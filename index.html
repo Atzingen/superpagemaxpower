@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS AI — Sinta a realidade através de dados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__logo">
+      <span class="nav__logo-symbol">◆</span>
+      <span class="nav__logo-text">NEXUS</span>
+    </div>
+    <div class="nav__links">
+      <a href="#about">Sobre</a>
+      <a href="#capabilities">Capacidades</a>
+      <a href="#architecture">Arquitetura</a>
+      <a href="#contact" class="nav__cta">Acesso Antecipado</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__grid-bg"></div>
+    <div class="hero__content">
+      <div class="hero__tag">
+        <span class="hero__tag-dot"></span>
+        <span class="hero__tag-text">PERCEPÇÃO SENSORIAL ARTIFICIAL</span>
+      </div>
+      <h1 class="hero__title">
+        <span class="hero__title-line hero__title-line--1">Sinta a</span>
+        <span class="hero__title-line hero__title-line--2">realidade</span>
+        <span class="hero__title-line hero__title-line--3">através de <em>dados</em></span>
+      </h1>
+      <p class="hero__sub">
+        NEXUS interpreta sinais do mundo físico — som, luz, vibração, campos
+        eletromagnéticos — e os traduz em insights que humanos podem compreender.
+      </p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">Solicitar Demo</a>
+        <a href="#capabilities" class="btn btn--ghost">Ver Capacidades →</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__orb">
+        <div class="hero__orb-ring hero__orb-ring--1"></div>
+        <div class="hero__orb-ring hero__orb-ring--2"></div>
+        <div class="hero__orb-ring hero__orb-ring--3"></div>
+        <div class="hero__orb-core"></div>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span>SCROLL</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Stats bar -->
+  <section class="stats">
+    <div class="stats__item">
+      <span class="stats__number">14</span>
+      <span class="stats__label">Tipos de sensores suportados</span>
+    </div>
+    <div class="stats__divider"></div>
+    <div class="stats__item">
+      <span class="stats__number">0.3ms</span>
+      <span class="stats__label">Latência de processamento</span>
+    </div>
+    <div class="stats__divider"></div>
+    <div class="stats__item">
+      <span class="stats__number">99.7%</span>
+      <span class="stats__label">Precisão em ambientes reais</span>
+    </div>
+    <div class="stats__divider"></div>
+    <div class="stats__item">
+      <span class="stats__number">∞</span>
+      <span class="stats__label">Fluxos simultâneos</span>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="about__label">
+      <span class="section-number">01</span>
+      <span class="section-title">SOBRE</span>
+    </div>
+    <div class="about__content">
+      <h2 class="about__heading">
+        O mundo emite sinais<br>
+        que nenhum humano<br>
+        consegue <span class="text-accent">perceber</span>.
+      </h2>
+      <div class="about__text">
+        <p>
+          Frequências ultrassônicas. Micro-vibrações em estruturas de concreto.
+          Flutuações imperceptíveis em campos eletromagnéticos. Padrões térmicos
+          invisíveis ao olho nu.
+        </p>
+        <p>
+          NEXUS foi projetado para capturar, interpretar e traduzir esses sinais
+          em linguagem natural — transformando o invisível em acionável. Não é
+          apenas monitoramento: é <strong>percepção aumentada</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities -->
+  <section class="capabilities" id="capabilities">
+    <div class="capabilities__header">
+      <span class="section-number">02</span>
+      <span class="section-title">CAPACIDADES</span>
+      <h2 class="capabilities__heading">Seis sentidos.<br>Amplificados.</h2>
+    </div>
+    <div class="capabilities__grid">
+      <div class="cap-card">
+        <div class="cap-card__icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="24" cy="24" r="20"/>
+            <path d="M24 4 C24 4 32 16 32 24 C32 32 24 44 24 44 C24 44 16 32 16 24 C16 16 24 4 24 4Z"/>
+            <line x1="4" y1="24" x2="44" y2="24"/>
+          </svg>
+        </div>
+        <h3 class="cap-card__title">Análise Acústica</h3>
+        <p class="cap-card__desc">
+          Detecta anomalias em frequências de 0.1Hz a 200kHz. Identifica falhas
+          mecânicas, vazamentos e degradação estrutural pelo som.
+        </p>
+        <span class="cap-card__tag">ÁUDIO</span>
+      </div>
+      <div class="cap-card cap-card--featured">
+        <div class="cap-card__icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polygon points="24,2 44,14 44,34 24,46 4,34 4,14"/>
+            <polygon points="24,10 36,17 36,31 24,38 12,31 12,17"/>
+            <circle cx="24" cy="24" r="4"/>
+          </svg>
+        </div>
+        <h3 class="cap-card__title">Percepção Eletromagnética</h3>
+        <p class="cap-card__desc">
+          Mapeia campos EM em tempo real. Detecta interferências, localiza fontes
+          de emissão e prevê falhas em redes elétricas.
+        </p>
+        <span class="cap-card__tag">EM FIELDS</span>
+      </div>
+      <div class="cap-card">
+        <div class="cap-card__icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="4" y="4" width="40" height="40" rx="4"/>
+            <path d="M4 16h40M4 28h40M4 40h40M16 4v40M28 4v40M40 4v40"/>
+          </svg>
+        </div>
+        <h3 class="cap-card__title">Análise Vibracional</h3>
+        <p class="cap-card__desc">
+          Micro-vibrações em pontes, edifícios e maquinário industrial. Prevê
+          colapsos com semanas de antecedência.
+        </p>
+        <span class="cap-card__tag">VIBRAÇÃO</span>
+      </div>
+      <div class="cap-card">
+        <div class="cap-card__icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M8 40 Q16 8 24 24 Q32 40 40 8"/>
+            <circle cx="8" cy="40" r="3"/>
+            <circle cx="40" cy="8" r="3"/>
+          </svg>
+        </div>
+        <h3 class="cap-card__title">Visão Termal</h3>
+        <p class="cap-card__desc">
+          Resolução de 0.01°C. Identifica padrões térmicos anômalos em
+          equipamentos, ambientes e até organismos vivos.
+        </p>
+        <span class="cap-card__tag">INFRAVERMELHO</span>
+      </div>
+      <div class="cap-card">
+        <div class="cap-card__icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="24" cy="24" r="20"/>
+            <path d="M10 24 C14 18 20 20 24 14 C28 20 34 18 38 24"/>
+            <path d="M10 30 C14 24 20 26 24 20 C28 26 34 24 38 30"/>
+            <path d="M10 36 C14 30 20 32 24 26 C28 32 34 30 38 36"/>
+          </svg>
+        </div>
+        <h3 class="cap-card__title">Composição Atmosférica</h3>
+        <p class="cap-card__desc">
+          Analisa partículas e gases em tempo real. Detecta contaminantes,
+          variações de pressão e correntes de ar invisíveis.
+        </p>
+        <span class="cap-card__tag">QUÍMICO</span>
+      </div>
+      <div class="cap-card">
+        <div class="cap-card__icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M24 4v40"/>
+            <path d="M4 24h40"/>
+            <circle cx="24" cy="24" r="8"/>
+            <circle cx="24" cy="24" r="16"/>
+            <line x1="8" y1="8" x2="40" y2="40"/>
+            <line x1="40" y1="8" x2="8" y2="40"/>
+          </svg>
+        </div>
+        <h3 class="cap-card__title">Fusão Multimodal</h3>
+        <p class="cap-card__desc">
+          Combina todos os sensores em uma única representação coerente.
+          Correlação cruzada revela padrões que nenhum sensor sozinho detectaria.
+        </p>
+        <span class="cap-card__tag">SÍNTESE</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architecture -->
+  <section class="architecture" id="architecture">
+    <div class="architecture__header">
+      <span class="section-number">03</span>
+      <span class="section-title">ARQUITETURA</span>
+    </div>
+    <div class="architecture__content">
+      <div class="architecture__diagram">
+        <div class="arch-layer">
+          <div class="arch-layer__label">CAMADA SENSORIAL</div>
+          <div class="arch-layer__nodes">
+            <span>Acústico</span><span>EM</span><span>Vibração</span><span>Termal</span><span>Químico</span><span>Óptico</span>
+          </div>
+        </div>
+        <div class="arch-connector">
+          <div class="arch-connector__line"></div>
+          <div class="arch-connector__pulse"></div>
+        </div>
+        <div class="arch-layer arch-layer--core">
+          <div class="arch-layer__label">NEXUS CORE</div>
+          <div class="arch-layer__desc">Transformer multimodal com atenção cruzada entre modalidades sensoriais. 47B parâmetros otimizados para percepção em tempo real.</div>
+        </div>
+        <div class="arch-connector">
+          <div class="arch-connector__line"></div>
+          <div class="arch-connector__pulse"></div>
+        </div>
+        <div class="arch-layer">
+          <div class="arch-layer__label">CAMADA DE TRADUÇÃO</div>
+          <div class="arch-layer__nodes">
+            <span>Linguagem Natural</span><span>Visualização</span><span>Alertas</span><span>API</span>
+          </div>
+        </div>
+      </div>
+      <div class="architecture__details">
+        <div class="arch-detail">
+          <h4>Processamento Edge</h4>
+          <p>Inferência local em hardware dedicado. Nenhum dado sensorial sai do seu perímetro. Latência sub-milissegundo garantida.</p>
+        </div>
+        <div class="arch-detail">
+          <h4>Aprendizado Contínuo</h4>
+          <p>O modelo se adapta ao ambiente específico de cada instalação. Quanto mais tempo operando, mais preciso fica.</p>
+        </div>
+        <div class="arch-detail">
+          <h4>Zero Trust</h4>
+          <p>Criptografia ponta a ponta. Auditoria completa de cada inferência. Compliance com LGPD, GDPR e SOC 2 Type II.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section class="contact" id="contact">
+    <div class="contact__bg-text">NEXUS</div>
+    <div class="contact__content">
+      <h2 class="contact__heading">
+        Pronto para <span class="text-accent">perceber</span><br>
+        o que sempre esteve lá?
+      </h2>
+      <p class="contact__sub">
+        Acesso antecipado disponível para parceiros selecionados em
+        infraestrutura crítica, manufatura e pesquisa científica.
+      </p>
+      <form class="contact__form" onsubmit="event.preventDefault();">
+        <input type="email" placeholder="seu@email.com" class="contact__input" required>
+        <button type="submit" class="btn btn--primary btn--large">Solicitar Acesso</button>
+      </form>
+      <p class="contact__disclaimer">
+        Sem spam. Apenas atualizações relevantes sobre o programa de acesso antecipado.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="nav__logo-symbol">◆</span>
+        <span class="nav__logo-text">NEXUS</span>
+      </div>
+      <div class="footer__links">
+        <a href="#">Documentação</a>
+        <a href="#">API Reference</a>
+        <a href="#">Blog</a>
+        <a href="#">Carreiras</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 NEXUS AI. Todos os direitos reservados.</span>
+      <span class="footer__status">
+        <span class="footer__status-dot"></span>
+        Todos os sistemas operacionais
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    // Intersection Observer for scroll animations
+    const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.about__heading, .about__text, .cap-card, .arch-layer, .arch-detail, .contact__heading, .contact__form, .stats__item').forEach(el => {
+      el.classList.add('fade-up');
+      observer.observe(el);
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Nav background on scroll
+    const nav = document.querySelector('.nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('nav--scrolled', window.scrollY > 80);
+    });
+  </script>
+</body>
+</html>

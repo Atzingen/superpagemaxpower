@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    container_name: superpagemaxpower
+    restart: unless-stopped
+    ports:
+      - "8005:80"
